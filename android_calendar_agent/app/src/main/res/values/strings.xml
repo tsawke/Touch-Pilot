@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Calendar Agent</string>
+    <string name="btn_import_clipboard">Import from Clipboard</string>
+    <string name="btn_create">Create Events</string>
+    <string name="btn_rollback">Rollback Last Run</string>
+    <string name="tv_status_idle">Ready to import.</string>
+</resources>
